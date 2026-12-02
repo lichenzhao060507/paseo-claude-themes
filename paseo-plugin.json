@@ -1,0 +1,8 @@
+{
+  "id": "claude-themes",
+  "name": "Claude Themes",
+  "description": "Claude-inspired light and dark themes for Paseo, using Anthropic's warm parchment and coral palette.",
+  "requirements": {
+    "paseo": ">=0.16.0"
+  }
+}

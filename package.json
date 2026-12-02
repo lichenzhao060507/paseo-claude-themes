@@ -1,0 +1,14 @@
+{
+  "name": "paseo-claude-themes",
+  "version": "0.1.0",
+  "description": "Claude-inspired themes for Paseo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "^0.18.2",
+    "typescript": "^5.6.0"
+  }
+}
